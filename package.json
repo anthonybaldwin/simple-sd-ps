@@ -1,0 +1,14 @@
+{
+  "name": "sd-ps",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/plugin.js --bundle --platform=node --format=cjs --outfile=com.anthonybaldwin.runscript.sdPlugin/bin/plugin.cjs"
+  },
+  "dependencies": {
+    "@elgato/streamdeck": "^2.1.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

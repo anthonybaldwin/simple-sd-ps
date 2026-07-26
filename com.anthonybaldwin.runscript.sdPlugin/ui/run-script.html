@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <script src="sdpi-components.js"></script>
+</head>
+<body>
+    <sdpi-item label="Command">
+        <sdpi-textarea setting="command" rows="3"
+            placeholder="powershell -ExecutionPolicy Bypass -File C:\tools\awake.ps1 -Minutes 90"></sdpi-textarea>
+    </sdpi-item>
+    <sdpi-item label="Key label">
+        <sdpi-textfield setting="label" placeholder="Shown on the key while idle"></sdpi-textfield>
+    </sdpi-item>
+    <sdpi-item label="Text position">
+        <sdpi-select setting="titlePos" default="bottom">
+            <option value="top">Top</option>
+            <option value="middle">Middle</option>
+            <option value="bottom">Bottom</option>
+        </sdpi-select>
+    </sdpi-item>
+    <sdpi-item label="Text size">
+        <sdpi-select setting="textSize" default="22">
+            <option value="18">Small</option>
+            <option value="22">Medium</option>
+            <option value="28">Large</option>
+        </sdpi-select>
+    </sdpi-item>
+    <sdpi-item label="Running color">
+        <sdpi-color setting="runColor" default="#0fad3d"></sdpi-color>
+    </sdpi-item>
+    <sdpi-item label="Idle color">
+        <sdpi-color setting="idleColor" default="#2d2d2d"></sdpi-color>
+    </sdpi-item>
+    <sdpi-item label="Script output">
+        <sdpi-checkbox setting="hideOutput" label="Hide script output on the key"></sdpi-checkbox>
+    </sdpi-item>
+    <sdpi-item label="Terminal">
+        <sdpi-checkbox setting="showWindow" label="Run in a visible terminal window (output goes to the window, not the key)"></sdpi-checkbox>
+    </sdpi-item>
+    <sdpi-item label="Feedback">
+        <p style="margin:0; font-size:11px; color:#969696;">
+            Press runs the command; press again stops it.<br/>
+            Script stdout lines are drawn on the key.<br/>
+            Start a line with hex colors to set the key tint<br/>
+            and optionally the text color:<br/>
+            <code>#22c55e 45m left</code> — green key, white text<br/>
+            <code>#22c55e #000 45m</code> — green key, black text<br/><br/>
+            <b>Important:</b> Stream Deck ignores plugin drawing on keys
+            with a custom image or title set. Leave both unset and use
+            the Key label field above instead.
+        </p>
+    </sdpi-item>
+</body>
+</html>

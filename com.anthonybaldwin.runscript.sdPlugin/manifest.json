@@ -1,0 +1,43 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "Name": "Run Script",
+  "Version": "1.0.0.0",
+  "Author": "Anthony Baldwin",
+  "Description": "Toggle any command or script from a key: press to run, press again to stop. Script stdout lines update the key title; lines starting with a hex color tint the key.",
+  "UUID": "com.anthonybaldwin.runscript",
+  "Icon": "imgs/plugin-icon",
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "6.5"
+  },
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Nodejs": {
+    "Version": "20",
+    "Debug": ""
+  },
+  "CodePath": "bin/plugin.cjs",
+  "Actions": [
+    {
+      "Name": "Run Script",
+      "UUID": "com.anthonybaldwin.runscript.run",
+      "Icon": "imgs/action-icon",
+      "Tooltip": "Press to run a command; press again to stop it.",
+      "PropertyInspectorPath": "ui/run-script.html",
+      "DisableAutomaticStates": true,
+      "Controllers": ["Keypad"],
+      "States": [
+        {
+          "Image": "imgs/key-idle"
+        },
+        {
+          "Image": "imgs/key-active"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+node_modules/
+logs/
+
+# Precompiled from JobKill.cs (see README) — build locally, don't ship a binary.
+com.anthonybaldwin.runscript.sdPlugin/JobKill.dll
